@@ -34,20 +34,20 @@ Cette formation permet de découvrir Power BI à travers un cas pratique de bout
 ## Plan de la formation et répartition horaire
 
 | Horaire | Module | Durée |
-| --- | --- | --- | ---: |
+|---|---|---:|
 | 09h00 – 09h30 | M01 – Introduction à Power BI | 30 min |
 | 09h30 – 10h00 | M02 – Connexion aux sources de données | 30 min |
 | 10h00 – 10h45 | M03 – Qualité et nettoyage des données | 45 min |
-| 10h45 – 11h00 | Pause | | 15 min |
+| 10h45 – 11h00 | *Pause* | *15 min* |
 | 11h00 – 12h30 | M04 – Transformation et enrichissement | 1h30 |
-| 12h30 – 13h30 | Pause déjeuner | | 1h |
+| 12h30 – 13h30 | *Pause déjeuner* | *1h* |
 | 13h30 – 14h15 | M05 – Modélisation des données | 45 min |
 | 14h15 – 15h00 | M06 – Introduction au langage DAX | 45 min |
-| 15h00 – 15h15 | Pause | | 15 min |
+| 15h00 – 15h15 | *Pause* | *15 min* |
 | 15h15 – 16h30 | M07 – Création d'un rapport interactif | 1h15 |
 | 16h30 – 17h00 | M08 – Publication sur Power BI Service | 30 min |
 | 17h00 – 17h30 | M09 – Challenge final et évaluation | 30 min |
-| | **Total formation** | | **7h** |
+| | **Total formation (hors pauses)** | **7h** |
 
 ## Approche pédagogique
 
