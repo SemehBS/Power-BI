@@ -57,13 +57,13 @@
 7. Marquez Calendar comme **table de dates** en choisissant la colonne Date (menu Outils de table ou menu contextuel).
 8. Dans la table Calendar, sélectionnez Libellé mois et choisissez **Trier par colonne > Mois**.
 
-![Création d'une table](../../Resources/Images/image61.png)
+![Création d'une table](Resources/Images/image61.png)
 
-![Table Calendar créée](../../Resources/Images/image62.png)
+![Table Calendar créée](Resources/Images/image62.png)
 
-![Ajout d'une colonne calculée](../../Resources/Images/image63.png)
+![Ajout d'une colonne calculée](Resources/Images/image63.png)
 
-![Marquage en tant que table de dates](../../Resources/Images/image64.png)
+![Marquage en tant que table de dates](Resources/Images/image64.png)
 
 ### 2. Observer un modèle sans relation (5 min)
 
@@ -77,11 +77,11 @@
 4. Observez la forme du graphique. En l'absence de relation, un mois du calendrier ne filtre pas les ventes : un même total peut se répéter.
 5. Pour comparer, créez un deuxième histogramme avec `Financials[Month Number]` en axe et la somme de Sales en valeur.
 
-![Vue Modèle avec deux tables](../../Resources/Images/image67.png)
+![Vue Modèle avec deux tables](Resources/Images/image67.png)
 
-![Ventes par mois sans relation](../../Resources/Images/image68.png)
+![Ventes par mois sans relation](Resources/Images/image68.png)
 
-![Ventes par mois en utilisant Financials](../../Resources/Images/image69.png)
+![Ventes par mois en utilisant Financials](Resources/Images/image69.png)
 
 ### 3. Créer la relation (10 min)
 
@@ -100,9 +100,9 @@
 4. Validez. Si Power BI indique une erreur, contrôlez le type Date des deux clés et l'unicité de Calendar[Date].
 5. Revenez à la page de test et vérifiez que les ventes par mois réagissent désormais à Calendar. Comparez les valeurs pour les mois où Financials contient des ventes.
 
-![Création de la relation](../../Resources/Images/image70.png)
+![Création de la relation](Resources/Images/image70.png)
 
-![Comparaison des visuels après création de la relation](../../Resources/Images/image71.png)
+![Comparaison des visuels après création de la relation](Resources/Images/image71.png)
 
 ## Exercice en autonomie (5 min)
 

@@ -53,9 +53,9 @@
 
 5. Repérez l'icône de calculatrice devant chaque mesure. En vue Table/Données, observez que ces mesures ne deviennent pas des colonnes contenant des valeurs par ligne.
 
-![Bouton Nouvelle mesure](../../Resources/Images/image57.jpeg)
+![Bouton Nouvelle mesure](Resources/Images/image57.jpeg)
 
-![Mesure ajoutée à Financials](../../Resources/Images/image59.png)
+![Mesure ajoutée à Financials](Resources/Images/image59.png)
 
 ### 2. Comparer les agrégations et formater (7 min)
 
@@ -65,11 +65,11 @@
 4. Ajoutez une carte Nombre Lignes. Comparez avec le nombre d'enregistrements dans la vue Table à filtres identiques.
 5. Dans les outils de mesure, choisissez un format monétaire cohérent avec le fichier pour Total Ventes, Total Profit et Profit Moyen (par exemple deux décimales si pertinent). Formatez Nombre Lignes en entier, et Total Unités Vendues selon la précision source. N'inventez pas une devise si elle n'a pas été confirmée.
 
-![Visuel Carte](../../Resources/Images/image74.png)
+![Visuel Carte](Resources/Images/image74.png)
 
-![Modification de l'agrégation vers Moyenne](../../Resources/Images/image77.png)
+![Modification de l'agrégation vers Moyenne](Resources/Images/image77.png)
 
-![Formatage d'une mesure](../../Resources/Images/image81.png)
+![Formatage d'une mesure](Resources/Images/image81.png)
 
 ### 3. Calculer le taux de marge et observer les filtres (7 min)
 

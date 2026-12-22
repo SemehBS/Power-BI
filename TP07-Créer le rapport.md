@@ -36,9 +36,9 @@
 
 4. Alignez les cartes en haut du canevas et donnez à chacune un titre explicite. Vous pouvez ajouter un logo uniquement s'il est fourni et autorisé.
 
-![Insertion du titre](../../Resources/Images/image100.png)
+![Insertion du titre](Resources/Images/image100.png)
 
-![Exemple de cartes d'indicateurs du TP initial](../../Resources/Images/image158.png)
+![Exemple de cartes d'indicateurs du TP initial](Resources/Images/image158.png)
 
 ### 2. Visualiser l'évolution des bénéfices (8 min)
 
@@ -49,9 +49,9 @@
 5. Activez les étiquettes si elles restent lisibles. Identifiez la période la plus rentable en consultant les valeurs affichées.
 6. Pour tester la navigation hiérarchique, créez temporairement un histogramme avec Année puis Libellé mois en axe et Total Profit en valeur. Utilisez les commandes de descente/remontée du niveau de détail. Vous pouvez supprimer ce visuel de test ensuite.
 
-![Exemples de navigation hiérarchique sur les dates](../../Resources/Images/image103.png)
+![Exemples de navigation hiérarchique sur les dates](Resources/Images/image103.png)
 
-![Exemple de bénéfices par période](../../Resources/Images/image105.png)
+![Exemple de bénéfices par période](Resources/Images/image105.png)
 
 ### 3. Visualiser les performances géographiques (6 min)
 
@@ -60,7 +60,7 @@
 3. Vérifiez que les pays sont correctement géolocalisés. Si le visuel cartographique est indisponible ou interdit, utilisez à la place un **graphique à barres** : axe Country, valeur Total Profit, tri décroissant.
 4. Ajoutez le titre « Bénéfices par pays ». Identifiez le pays ayant le Total Profit le plus élevé.
 
-![Exemple de carte des bénéfices par pays](../../Resources/Images/image106.png)
+![Exemple de carte des bénéfices par pays](Resources/Images/image106.png)
 
 ### 4. Analyser les ventes par produit et segment (6 min)
 
@@ -76,7 +76,7 @@
 3. Donnez-lui le titre « Ventes par produit et segment ». Comparez les barres et utilisez les infobulles pour identifier les combinaisons performantes.
 4. Disposez-le sous le graphique temporel et le visuel géographique.
 
-![Exemple d'histogramme groupé](../../Resources/Images/image107.png)
+![Exemple d'histogramme groupé](Resources/Images/image107.png)
 
 ### 5. Rendre le rapport interactif (8 min)
 
@@ -87,11 +87,11 @@
 5. Dans le volet Filtres, repérez les filtres du visuel, de la page et de toutes les pages. Ne les appliquez pas simultanément pour ce test.
 6. Effacez les sélections et vérifiez que le rapport revient à l'ensemble du périmètre.
 
-![Exemple de segment de date](../../Resources/Images/image109.png)
+![Exemple de segment de date](Resources/Images/image109.png)
 
-![Exemple de hiérarchie de dates](../../Resources/Images/image111.png)
+![Exemple de hiérarchie de dates](Resources/Images/image111.png)
 
-![Les trois niveaux de filtres](../../Resources/Images/image94.png)
+![Les trois niveaux de filtres](Resources/Images/image94.png)
 
 ### 6. Appliquer une mise en forme cohérente (4 min)
 
@@ -99,11 +99,11 @@
 2. Utilisez le volet Format pour harmoniser les titres, unités d'affichage, couleurs et formats de nombres.
 3. Alignez les visuels et évitez les chevauchements. Assurez-vous que les titres décrivent exactement les données présentées.
 
-![Choix d'un thème](../../Resources/Images/image112.jpeg)
+![Choix d'un thème](Resources/Images/image112.jpeg)
 
-![Volet Format](../../Resources/Images/image113.png)
+![Volet Format](Resources/Images/image113.png)
 
-![Exemple de rapport source, à adapter aux mesures et données de votre projet](../../Resources/Images/image1.png)
+![Exemple de rapport source, à adapter aux mesures et données de votre projet](Resources/Images/image1.png)
 
 ## Exercice en autonomie – Page Analyse des produits (15 min)
 
@@ -115,11 +115,11 @@
 6. Identifiez les trois produits ayant les ventes moyennes par ligne les plus élevées. Remplacez temporairement le critère Top 3 par Total Profit et comparez les résultats, puis revenez au critère initial.
 7. Contrôlez que le Top 3 ne filtre pas automatiquement l'ensemble de la page via un filtre de page. Selon le nombre de produits disponibles ou les ex æquo, le nombre de valeurs affichées peut différer.
 
-![Configuration du filtre N premiers](../../Resources/Images/image95.png)
+![Configuration du filtre N premiers](Resources/Images/image95.png)
 
-![Application du filtre Top 3](../../Resources/Images/image96.png)
+![Application du filtre Top 3](Resources/Images/image96.png)
 
-![Exemple de résultat Top 3](../../Resources/Images/image97.png)
+![Exemple de résultat Top 3](Resources/Images/image97.png)
 
 ## Questions métier et restitution
 

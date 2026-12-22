@@ -36,13 +36,13 @@
 
 4. Vérifiez les types : Year et Month Number en nombres entiers, Month en texte. Conservez la colonne Date d'origine.
 
-![Suppression des anciennes colonnes](../../Resources/Images/image26.png)
+![Suppression des anciennes colonnes](Resources/Images/image26.png)
 
-![Extraction de l'année](../../Resources/Images/image27.png)
+![Extraction de l'année](Resources/Images/image27.png)
 
-![Extraction du nom du mois](../../Resources/Images/image28.png)
+![Extraction du nom du mois](Resources/Images/image28.png)
 
-![Extraction du numéro du mois](../../Resources/Images/image29.png)
+![Extraction du numéro du mois](Resources/Images/image29.png)
 
 ### Atelier 4.2 – Calculer les indicateurs ligne à ligne (10 min)
 
@@ -63,11 +63,11 @@
 
 6. Vérifiez le type numérique et quelques valeurs calculées.
 
-![Calcul de Profit par soustraction](../../Resources/Images/image32.png)
+![Calcul de Profit par soustraction](Resources/Images/image32.png)
 
-![Ajout d'une colonne personnalisée](../../Resources/Images/image35.png)
+![Ajout d'une colonne personnalisée](Resources/Images/image35.png)
 
-![Fenêtre de calcul Manufacturing Cost](../../Resources/Images/image36.png)
+![Fenêtre de calcul Manufacturing Cost](Resources/Images/image36.png)
 
 **Attention :** Manufacturing Cost est une estimation des coûts de fabrication à partir des données disponibles. Ce n'est pas forcément le coût comptable COGS.
 
@@ -78,9 +78,9 @@
 3. Vérifiez que la borne est strictement antérieure à cette date, par exemple en contrôlant la date maximale du résultat.
 4. Notez cette règle métier : décembre 2014 est exclu du périmètre. Le rapport final devra en tenir compte.
 
-![Filtre chronologique](../../Resources/Images/image33.png)
+![Filtre chronologique](Resources/Images/image33.png)
 
-![Saisie de la date limite](../../Resources/Images/image34.png)
+![Saisie de la date limite](Resources/Images/image34.png)
 
 ### Atelier 4.4 – Classer les pays par région (10 min)
 
@@ -104,11 +104,11 @@
 4. Validez, définissez le type Texte, puis renommez l'étape **Ajout Région**. Ajoutez une description de la règle dans ses propriétés si votre interface le permet.
 5. Vérifiez les pays et les régions associés. Ouvrez les paramètres de l'étape pour corriger une règle si nécessaire.
 
-![Ajout d'une colonne conditionnelle](../../Resources/Images/image37.png)
+![Ajout d'une colonne conditionnelle](Resources/Images/image37.png)
 
-![Exemple de configuration des conditions (source à adapter à la table ci-dessus)](../../Resources/Images/image38.png)
+![Exemple de configuration des conditions (source à adapter à la table ci-dessus)](Resources/Images/image38.png)
 
-![Modification d'une étape appliquée](../../Resources/Images/image39.png)
+![Modification d'une étape appliquée](Resources/Images/image39.png)
 
 > Les pays sont classés d'après les règles de ce TP. Le Mexique appartient à l'Amérique du Nord ; les règles de l'ancien TP doivent être ajustées en conséquence.
 
@@ -120,19 +120,19 @@ Le fichier `MAJ 01.xlsx` apporte des ventes pour la Chine et le Japon. Le TP ini
 2. Sélectionnez la table de données correspondante. Renommez cette requête `MAJ01`.
 3. Inspectez les en-têtes et les types ; ils doivent correspondre aux colonnes de la table source Financials avant les enrichissements. Si nécessaire, renommez les champs de MAJ01 pour aligner les noms (les ajouts se font par nom de colonne, non par position). Vérifiez la présence de Country, Product, Segment, Date, Sales, COGS, Units Sold et Manufacturing Price. Ne créez pas de données manquantes arbitrairement : demandez validation au formateur si les schémas diffèrent.
 
-![Connexion au fichier de mise à jour](../../Resources/Images/image43.png)
+![Connexion au fichier de mise à jour](Resources/Images/image43.png)
 
-![Nouveaux pays du fichier MAJ 01](../../Resources/Images/image44.png)
+![Nouveaux pays du fichier MAJ 01](Resources/Images/image44.png)
 
 4. Sélectionnez la requête `Financials` et sa dernière étape appliquée.
 5. Utilisez **Accueil > Combiner > Ajouter des requêtes** (et non Fusionner les requêtes) puis choisissez MAJ01.
 6. Observez le résultat : les champs ajoutés auparavant, tels que Région et Manufacturing Cost, peuvent contenir des valeurs nulles sur les nouvelles lignes ; les règles de nettoyage et de filtrage n'ont pas été rejouées sur MAJ01 si l'ajout est placé à la fin.
 
-![Choix Ajouter des requêtes](../../Resources/Images/image45.png)
+![Choix Ajouter des requêtes](Resources/Images/image45.png)
 
-![Sélection de la deuxième requête](../../Resources/Images/image46.png)
+![Sélection de la deuxième requête](Resources/Images/image46.png)
 
-![Exemple de valeurs nulles après ajout tardif](../../Resources/Images/image48.png)
+![Exemple de valeurs nulles après ajout tardif](Resources/Images/image48.png)
 
 7. Corrigez l'ordre des étapes : déplacez l'étape d'ajout de requêtes juste après la navigation de la source Financials, avant les étapes de typage/nettoyage/enrichissement. Utilisez le menu de déplacement ou le glisser-déposer si disponible. Si le déplacement est impossible, supprimez uniquement l'ajout tardif, sélectionnez l'étape Navigation et insérez l'ajout à cet endroit (confirmez l'insertion si Power Query vous le demande). Une seule étape d'ajout doit subsister.
 8. Sélectionnez la dernière étape de Financials. Vérifiez qu'aucune étape n'est en erreur. Assurez-vous que les nouvelles lignes ont subi les mêmes transformations : uppercase, filtre Montana, date limite, Profit, Manufacturing Cost et Région. Si une transformation référence un champ inexistant, vérifiez l'alignement du schéma et la position de l'ajout.
@@ -157,12 +157,12 @@ Expliquez en une phrase pourquoi la position de l'étape d'ajout est déterminan
 ## Bonus – À traiter selon le rythme du groupe (hors temps prévu)
 
 - Depuis Date, ajoutez les colonnes Jour de la semaine et Nom du jour (captures `image30.png` et `image31.png` du TP source).
-- Sur une requête de test, créez un libellé de date avec **Ajouter une colonne > Fusionner les colonnes** en conservant les colonnes sources. Pour une date complète réelle, utilisez **Date** comme origine ; le jour de semaine n'est pas le jour du mois. Voir [image49](../../Resources/Images/image49.png) et [image50](../../Resources/Images/image50.png) pour le geste de fusion.
+- Sur une requête de test, créez un libellé de date avec **Ajouter une colonne > Fusionner les colonnes** en conservant les colonnes sources. Pour une date complète réelle, utilisez **Date** comme origine ; le jour de semaine n'est pas le jour du mois. Voir [image49](Resources/Images/image49.png) et [image50](Resources/Images/image50.png) pour le geste de fusion.
 - Si MAJ02 est disponible, dupliquez le projet avant le bonus. Importez `MAJ 02.xlsx` dans une requête distincte. Si les valeurs vides de Country et Product signifient réellement « même valeur que la ligne précédente », utilisez **Remplir > Vers le bas** dans cette requête, avant tout regroupement ou réordonnancement, puis vérifiez les lignes de début de groupe. N'écrasez pas le fichier RAW et ne remplissez pas à travers deux groupes non liés. Ajoutez cette requête au projet de test uniquement.
 
-![Exemple de fichier comportant des valeurs manquantes](../../Resources/Images/image51.png)
+![Exemple de fichier comportant des valeurs manquantes](Resources/Images/image51.png)
 
-![Remplissage vers le bas](../../Resources/Images/image54.png)
+![Remplissage vers le bas](Resources/Images/image54.png)
 
 ## Validation des acquis
 

@@ -27,7 +27,7 @@ Vous êtes chargé d'aider la direction commerciale d'une entreprise à analyser
 
 Le rapport final sera construit progressivement au fil des modules. La capture ci-dessous en illustre l'esprit (la maquette finale du parcours débutant pourra être différente).
 
-![Exemple de rapport de synthèse financière du TP initial](../../Resources/Images/image1.png)
+![Exemple de rapport de synthèse financière du TP initial](Resources/Images/image1.png)
 
 ## TP guidé – Découvrir l'environnement (10 min)
 
@@ -37,7 +37,7 @@ Le rapport final sera construit progressivement au fil des modules. La capture c
 2. Fermez la fenêtre d'accueil si elle apparaît et créez un rapport vierge.
 3. Identifiez les rubans **Accueil**, **Insertion**, **Modélisation** et **Affichage**.
 
-![Fenêtre de démarrage de Power BI Desktop](../../Resources/Images/image2.png)
+![Fenêtre de démarrage de Power BI Desktop](Resources/Images/image2.png)
 
 ### 2. Explorer les vues
 

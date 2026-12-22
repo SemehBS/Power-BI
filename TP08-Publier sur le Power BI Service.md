@@ -31,7 +31,7 @@
 4. Sélectionnez l'espace de travail autorisé par le formateur (par exemple un espace de formation ou Mon espace de travail si autorisé).
 5. Lancez la publication. Si un rapport de même nom existe, ne le remplacez pas sans vérifier qu'il vous appartient et que le formateur l'autorise.
 
-![Sélection de l'espace de travail](../../Resources/Images/image114.png)
+![Sélection de l'espace de travail](Resources/Images/image114.png)
 
 ### 2. Consulter le rapport
 
@@ -40,9 +40,9 @@
 3. Naviguez vers **Synthèse financière**, puis **Analyse des produits**.
 4. Testez le segment Année, observez les variations et réinitialisez les filtres.
 
-![Ouverture du rapport dans Power BI Service](../../Resources/Images/image115.jpeg)
+![Ouverture du rapport dans Power BI Service](Resources/Images/image115.jpeg)
 
-![Rapport dans le navigateur](../../Resources/Images/image116.png)
+![Rapport dans le navigateur](Resources/Images/image116.png)
 
 ### 3. Retrouver les éléments publiés
 
@@ -51,9 +51,9 @@
 3. Identifiez les éléments liés à votre rapport : le **rapport** (pages/visuels) et le **modèle sémantique** (tables, relations, mesures).
 4. Rouvrez le rapport depuis la liste.
 
-![Liste des espaces de travail](../../Resources/Images/image117.png)
+![Liste des espaces de travail](Resources/Images/image117.png)
 
-![Rapport et modèle sémantique dans le Service](../../Resources/Images/image118.png)
+![Rapport et modèle sémantique dans le Service](Resources/Images/image118.png)
 
 ## Exercice en autonomie (5 min)
 

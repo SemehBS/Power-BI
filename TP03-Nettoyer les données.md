@@ -30,11 +30,11 @@
 5. Sélectionnez `Profit`. Relevez la valeur maximale affichée et le nombre de lignes de la table.
 6. Recherchez les cellules vides ou en erreur dans les colonnes principales et notez vos observations.
 
-![Valeurs distinctes de Country](../../Resources/Images/image7.png)
+![Valeurs distinctes de Country](Resources/Images/image7.png)
 
-![Options de profilage](../../Resources/Images/image9.png)
+![Options de profilage](Resources/Images/image9.png)
 
-![Profil de la colonne Profit](../../Resources/Images/image10.png)
+![Profil de la colonne Profit](Resources/Images/image10.png)
 
 > Une ligne représente un enregistrement de vente agrégé selon la granularité du fichier ; le nombre de lignes n'est pas nécessairement le nombre de transactions commerciales.
 
@@ -46,11 +46,11 @@
 4. Supprimez uniquement l'étape de test que vous venez d'ajouter dans **Étapes appliquées** ; si plusieurs étapes ont été ajoutées pendant le test, retirez-les en ordre inverse. Vérifiez que les pays redeviennent du texte.
 5. Observez le type de `Units Sold`. Testez la conversion vers Nombre entier sur une nouvelle étape, comparez les valeurs avant/après, puis supprimez cette étape de test. Conservez un type numérique décimal pour le projet tant que l'arrondi des quantités n'est pas validé par le métier.
 
-![Erreur de conversion de Country](../../Resources/Images/image13.png)
+![Erreur de conversion de Country](Resources/Images/image13.png)
 
-![Suppression d'une étape](../../Resources/Images/image14.png)
+![Suppression d'une étape](Resources/Images/image14.png)
 
-![Modification du type de données](../../Resources/Images/image15.png)
+![Modification du type de données](Resources/Images/image15.png)
 
 ### 3. Normaliser et filtrer
 
@@ -62,13 +62,13 @@
 | Product | Décocher `Montana` dans le filtre | Produit écarté du périmètre du rapport |
 | Segment | **Remplacer les valeurs** : `MIDMARKET` par `MID-MARKET` | Libellé uniformisé |
 
-![Mise en majuscules](../../Resources/Images/image17.png)
+![Mise en majuscules](Resources/Images/image17.png)
 
-![Renommage de Month Name](../../Resources/Images/image21.png)
+![Renommage de Month Name](Resources/Images/image21.png)
 
-![Filtrage du produit Montana](../../Resources/Images/image22.png)
+![Filtrage du produit Montana](Resources/Images/image22.png)
 
-![Remplacement de valeurs](../../Resources/Images/image24.png)
+![Remplacement de valeurs](Resources/Images/image24.png)
 
 Le filtre sur Montana est une règle métier du cas pratique ; il ne signifie pas que les données du produit sont incorrectes.
 
@@ -76,7 +76,7 @@ Le filtre sur Montana est une règle métier du cas pratique ; il ne signifie pa
 
 Dans les étapes appliquées, identifiez les étapes de mise en forme, renommage, filtrage et remplacement. Cliquez sur une étape avant le filtre du produit, puis sur la dernière étape, pour constater son effet.
 
-![Étapes appliquées](../../Resources/Images/image23.png)
+![Étapes appliquées](Resources/Images/image23.png)
 
 ## Exercice en autonomie (5 min)
 

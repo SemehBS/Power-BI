@@ -27,7 +27,7 @@
 2. Parcourez votre dossier de travail et sélectionnez `Données de vente RAW.xlsx`.
 3. Cliquez sur **Ouvrir**.
 
-![Sélection du connecteur Excel](../../Resources/Images/image3.png)
+![Sélection du connecteur Excel](Resources/Images/image3.png)
 
 ### 2. Explorer le Navigateur
 
@@ -36,9 +36,9 @@
 3. Dans l'aperçu, repérez les colonnes `Country`, `Product`, `Segment`, `Units Sold`, `Sales`, `COGS`, `Profit` et `Date`.
 4. Identifiez la différence entre les boutons **Charger** et **Transformer les données**. Choisissez **Transformer les données**, car les transformations seront effectuées avant la finalisation du modèle.
 
-![Présentation du Navigateur](../../Resources/Images/image4.png)
+![Présentation du Navigateur](Resources/Images/image4.png)
 
-![Sélection de la table Financials](../../Resources/Images/image5.png)
+![Sélection de la table Financials](Resources/Images/image5.png)
 
 ### 3. Découvrir l'éditeur Power Query
 
@@ -50,7 +50,7 @@ Dans l'éditeur :
 4. Cliquez de nouveau sur la dernière étape pour retrouver l'aperçu complet.
 5. Pour disposer d'un fichier de reprise, sélectionnez **Accueil > Fermer et appliquer**. Attendez la fin du chargement.
 
-![Interface de Power Query](../../Resources/Images/image6.png)
+![Interface de Power Query](Resources/Images/image6.png)
 
 ## Exercice en autonomie (5 min)
 
