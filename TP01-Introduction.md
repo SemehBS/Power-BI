@@ -11,8 +11,6 @@
 - Créez un dossier de travail local pour vos fichiers Power BI. Utilisez **Fichier > Enregistrer sous** pour conserver chaque point de reprise sans écraser le précédent.
 - Le formateur peut fournir un fichier corrigé du module précédent si vous n'avez pas terminé celui-ci.
 
-> Les captures du TP d'origine sont référencées dans le dossier `Resources/Images/` à la racine du dépôt. Elles seront visibles après ajout des images au dépôt ; les étapes ci-dessous restent réalisables sans ces captures. Les libellés de l'interface peuvent varier selon la langue et la version de Power BI Desktop.
-
 ## Objectifs du TP
 
 - Identifier les composants de Power BI Desktop et leurs rôles.
