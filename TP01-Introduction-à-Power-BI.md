@@ -77,4 +77,4 @@ Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : introduction, 
 
 ---
 
-[TP 02 →](../TP02-Se-connecter-aux-sources-de-données-avec-Power-BI.md)
+[TP 02 →](TP02-Se-connecter-aux-sources-de-données-avec-Power-BI.md)
