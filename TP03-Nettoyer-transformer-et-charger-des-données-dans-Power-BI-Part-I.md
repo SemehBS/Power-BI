@@ -1,4 +1,4 @@
-# TP 03 – Qualité et nettoyage des données
+# TP 03 – Nettoyer transformer et charger des données dans Power BI Part I
 
 > **Devoteam | Power BI Fundamentals – Niveau débutant**  
 > **Module M03** · 10h00 – 10h45 · 45 min (cours, démonstration et pratique)  
@@ -96,4 +96,4 @@ Cliquez sur **Fermer et appliquer** puis enregistrez sous `TPSales-M03.pbix`. La
 
 ---
 
-[← TP 02](../TP02-Importation.md) | [TP 04 →](../TP04-Transformation.md)
+[← TP 02](TP02-Se-connecter-aux-sources-de-données-avec-Power-BI.md) | [TP 04 →](TP04-Nettoyer-transformer-et-charger-des-données-dans-Power-BI-Part-II.md)

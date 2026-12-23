@@ -1,4 +1,4 @@
-# TP 06 – Introduction au langage DAX
+# TP 06 – Créer des calculs de modèle à l'aide de DAX dans Power BI
 
 > **Devoteam | Power BI Fundamentals – Niveau débutant**  
 > **Module M06** · 14h15 – 15h00 · 45 min (cours, démonstration et pratique)  
@@ -109,4 +109,4 @@ Enregistrez sous `TPSales-M06.pbix`. Les huit mesures nommées dans ce module re
 
 ---
 
-[← TP 05](../05-Data-Modeling/TP05-Modelisation.md) | [TP 07 →](../07-Data-Visualization/TP07-Visualisation.md)
+[← TP 05](TP05-Concevoir-un-modèle-de-données-dans-Power-BI.md) | [TP 07 →](TP07-Création-de-rapports-avec-Power-BI-Desktop.md)

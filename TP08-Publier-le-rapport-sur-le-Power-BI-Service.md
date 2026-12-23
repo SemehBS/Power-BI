@@ -73,4 +73,4 @@ Enregistrez localement une copie `TPSales-M08.pbix` (idéalement avant publicati
 
 ---
 
-[← TP 07](../07-Data-Visualization/TP07-Visualisation.md) | [TP 09 →](../09-Final-Assessment/TP09-Challenge-Final.md)
+[← TP 07](TP07-Création-de-rapports-avec-Power-BI-Desktop.md) | [TP 09 →](TP09-Challenge-Final.md)

@@ -1,4 +1,4 @@
-# TP 02 – Connexion aux sources de données
+# TP 02 – Se connecter aux sources de données avec Power BI
 
 > **Devoteam | Power BI Fundamentals – Niveau débutant**  
 > **Module M02** · 09h30 – 10h00 · 30 min (cours, démonstration et pratique)  
@@ -72,4 +72,4 @@ Enregistrez sous `TPSales-M02.pbix`. Le modèle contient une table `Financials` 
 
 ---
 
-[← TP 01](../TP01-Introduction.md) | [TP 03 →](../TP03-Nettoyage.md)
+[← TP 01](TP01-Introduction-à-Power-BI.md) | [TP 03 →](TP03-Nettoyer-transformer-et-charger-des-données-dans-Power-BI-Part-I.md)

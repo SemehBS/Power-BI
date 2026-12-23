@@ -1,4 +1,4 @@
-# TP 05 – Modélisation des données
+# TP 05 – Concevoir un modèle de données dans Power BI
 
 > **Devoteam | Power BI Fundamentals – Niveau débutant**  
 > **Module M05** · 13h30 – 14h15 · 45 min (cours, démonstration et pratique)  
@@ -123,4 +123,4 @@ Enregistrez sous `TPSales-M05.pbix`. Le modèle contient Financials et Calendar,
 
 ---
 
-[← TP 04](../TP04-Transformation.md) | [TP 06 →](../TP06-DAX.md)
+[← TP 04](TP04-Nettoyer-transformer-et-charger-des-données-dans-Power-BI-Part-II.md) | [TP 06 →](TP06-Créer-des-calculs-de-modèle-à-l'aide-de-DAX-dans-Power-BI.md)

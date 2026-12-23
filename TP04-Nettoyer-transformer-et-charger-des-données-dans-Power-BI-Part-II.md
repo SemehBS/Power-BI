@@ -1,4 +1,4 @@
-# TP 04 – Transformation et enrichissement des données
+# TP 04 – Nettoyer transformer et charger des données dans Power BI Part II
 
 > **Devoteam | Power BI Fundamentals – Niveau débutant**  
 > **Module M04** · 11h00 – 12h30 · 1h30 (cours, démonstration et pratique)  
@@ -170,4 +170,4 @@ Cliquez sur **Fermer et appliquer** puis enregistrez sous `TPSales-M04.pbix`. La
 
 ---
 
-[← TP 03](../03-Data-Cleaning/TP03-Nettoyage.md) | [TP 05 →](../05-Data-Modeling/TP05-Modelisation.md)
+[← TP 03](TP03-Nettoyer-transformer-et-charger-des-données-dans-Power-BI-Part-I.md) | [TP 05 →](TP05-Concevoir-un-modèle-de-données-dans-Power-BI.md)

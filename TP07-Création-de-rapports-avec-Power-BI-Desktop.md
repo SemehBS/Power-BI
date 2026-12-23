@@ -1,4 +1,4 @@
-# TP 07 – Création d'un rapport interactif
+# TP 07 – Création de rapports avec Power BI Desktop
 
 > **Devoteam | Power BI Fundamentals – Niveau débutant**  
 > **Module M07** · 15h15 – 16h30 · 1h15 (cours, démonstration et pratique)  
@@ -139,4 +139,4 @@ Enregistrez sous `TPSales-M07.pbix`. Le rapport comprend une page Synthèse fina
 
 ---
 
-[← TP 06](../06-DAX-Fundamentals/TP06-DAX.md) | [TP 08 →](../08-PowerBI-Service/TP08-Publication.md)
+[← TP 06](TP06-Créer-des-calculs-de-modèle-à-l'aide-de-DAX-dans-Power-BI.md) | [TP 08 →](../08-PowerBI-Service/TP08-Publication.md)
