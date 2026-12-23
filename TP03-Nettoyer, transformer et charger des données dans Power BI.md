@@ -90,23 +90,10 @@ Utilisez le filtre de colonne, la distribution et le profil de colonne pour exam
 | Profit maximal du périmètre nettoyé | ... |
 | Valeurs en erreur sur Country, Product et Sales | ... |
 
-## Validation des acquis
-
-- [ ] Country et Segment sont en majuscules ; le libellé MID-MARKET est homogène.
-- [ ] Montana n'apparaît plus dans les données filtrées.
-- [ ] La colonne Country a retrouvé le type Texte après le test.
-- [ ] Les unités vendues restent numériques ; aucune perte de précision non autorisée n'est introduite.
-- [ ] Les valeurs manquantes ou erreurs restantes sont identifiées avec le formateur.
-
-
 ## Point de reprise
 
 Cliquez sur **Fermer et appliquer** puis enregistrez sous `TPSales-M03.pbix`. La requête Financials est nettoyée, les filtres métier sont documentés et aucun test d'erreur volontaire ne subsiste.
 
-## Traçabilité
-
-Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : étapes 8–35 ; audit, test de type et règles de nettoyage conservés, avec une conversion d'unités non destructive.. Les étapes sont reformulées et sélectionnées pour le parcours débutant.
-
 ---
 
-[← TP 02](../02-Data-Import/TP02-Importation.md) | [TP 04 →](../04-Data-Transformation/TP04-Transformation.md)
+[← TP 02](../TP02-Importation.md) | [TP 04 →](../TP04-Transformation.md)

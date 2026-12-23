@@ -103,22 +103,9 @@ Affichez-les dans deux cartes puis filtrez sur un produit. Notez le résultat, c
 
 Comparez `Profit Moyen` avec `DIVIDE([Total Profit], [Nombre Lignes])`. Si Profit contient des valeurs vides, AVERAGE exclut ces valeurs alors que COUNTROWS compte toutes les lignes ; un écart est donc possible. Les fonctions de filtrage avancé et de Time Intelligence seront étudiées au niveau intermédiaire.
 
-## Validation des acquis
-
-- [ ] Les mesures explicites fonctionnent et sont présentes dans Financials.
-- [ ] Les agrégations implicites et explicites équivalentes donnent le même résultat à filtres égaux.
-- [ ] Nombre Lignes ne doit pas être interprété comme un nombre de transactions si le grain des données ne le permet pas.
-- [ ] Taux Marge est formaté en pourcentage.
-- [ ] Les mesures réagissent aux filtres, et les segments de test sont réinitialisés.
-
-
 ## Point de reprise
 
 Enregistrez sous `TPSales-M06.pbix`. Les huit mesures nommées dans ce module restent dans Financials, prêtes à être réutilisées pour les prochains rapports.
-
-## Traçabilité
-
-Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : étapes 86–91, 119–138 et 156. Nommage harmonisé ; mesures Total Ventes, Ventes Moyennes et Taux Marge ajoutées ou adaptées.. Les étapes sont reformulées et sélectionnées pour le parcours débutant.
 
 ---
 

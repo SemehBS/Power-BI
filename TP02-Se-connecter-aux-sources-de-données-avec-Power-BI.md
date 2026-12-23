@@ -66,22 +66,10 @@ Dans Desktop ou Power Query, classez les colonnes suivantes par type attendu. Ne
 
 Question : pourquoi sélectionner une table Excel structurée plutôt qu'une feuille entière ?
 
-## Validation des acquis
-
-- [ ] La source est le bon classeur Excel, et seule la table Financials est importée.
-- [ ] Je sais expliquer quand utiliser Transformer les données plutôt que Charger.
-- [ ] Je sais retrouver la requête Financials et sa liste d'étapes appliquées.
-- [ ] Je retrouve Financials dans le volet Données de Power BI Desktop.
-
-
 ## Point de reprise
 
 Enregistrez sous `TPSales-M02.pbix`. Le modèle contient une table `Financials` issue du classeur Excel et sa requête est accessible dans Power Query.
 
-## Traçabilité
-
-Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : étapes 3–7 ; chargement et point de reprise ajoutés pour rendre le module autonome.. Les étapes sont reformulées et sélectionnées pour le parcours débutant.
-
 ---
 
-[← TP 01](../01-Introduction/TP01-Introduction.md) | [TP 03 →](../03-Data-Cleaning/TP03-Nettoyage.md)
+[← TP 01](../TP01-Introduction.md) | [TP 03 →](../TP03-Nettoyage.md)

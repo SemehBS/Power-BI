@@ -133,23 +133,9 @@
 
 > Ne recopiez pas les montants des captures du TP d'origine : les transformations et le périmètre temporel retenus peuvent différer. Décembre 2014 a été exclu au module 04. Les ventes et les bénéfices apportent des informations utiles, mais ne suffisent pas à eux seuls pour prendre une décision d'investissement.
 
-## Validation des acquis
-
-- [ ] Deux pages de rapport clairement nommées sont présentes.
-- [ ] Les KPI, le graphique temporel et les graphiques par pays et produit/segment sont cohérents.
-- [ ] Les mois sont présentés chronologiquement, sans confusion entre années.
-- [ ] Les segments modifient les indicateurs attendus.
-- [ ] Le filtre Top 3 de la deuxième page utilise la mesure voulue.
-- [ ] Les trois questions métier sont documentées avec les résultats du projet, et non ceux des captures.
-
-
 ## Point de reprise
 
 Enregistrez sous `TPSales-M07.pbix`. Le rapport comprend une page Synthèse financière et une page Analyse des produits. Masquez ou supprimez la page Tests avant publication ; réinitialisez les filtres.
-
-## Traçabilité
-
-Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : étapes 166–173, 179–199, 202–228 et sélection des étapes 283–308. Les cartes KPI et l'exercice Top 3 sont adaptés aux mesures du parcours.. Les étapes sont reformulées et sélectionnées pour le parcours débutant.
 
 ---
 

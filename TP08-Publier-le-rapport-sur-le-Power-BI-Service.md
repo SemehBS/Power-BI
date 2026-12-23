@@ -67,22 +67,9 @@
 
 Si vous suivez la démonstration faute d'accès, indiquez-le et décrivez les deux éléments observés dans la démonstration.
 
-## Validation des acquis
-
-- [ ] Le fichier local est enregistré.
-- [ ] Le rapport a été publié dans l'espace autorisé, ou la démonstration a été suivie.
-- [ ] Les visuels et les filtres fonctionnent après publication.
-- [ ] Je sais retrouver le rapport et le modèle sémantique.
-- [ ] Aucun accès public ou partage non autorisé n'a été créé.
-
-
 ## Point de reprise
 
 Enregistrez localement une copie `TPSales-M08.pbix` (idéalement avant publication) et gardez le nom de l'espace de travail ainsi que le statut de publication dans vos notes. Un fichier PBIX ne contient pas l'état des autorisations ni la configuration de l'espace cloud.
-
-## Traçabilité
-
-Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : étapes 229–237 ; contrôle des filtres et distinction entre rapport et modèle sémantique ajoutés.. Les étapes sont reformulées et sélectionnées pour le parcours débutant.
 
 ---
 

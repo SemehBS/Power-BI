@@ -164,23 +164,9 @@ Expliquez en une phrase pourquoi la position de l'étape d'ajout est déterminan
 
 ![Remplissage vers le bas](Resources/Images/image54.png)
 
-## Validation des acquis
-
-- [ ] Financials contient Date, Year, Month, Month Number, Profit, Manufacturing Cost et Région.
-- [ ] Les transformations s'appliquent aux deux sources de données.
-- [ ] MAJ01 reste une requête de préparation sans chargement autonome.
-- [ ] Les calculs ligne à ligne ont été vérifiés et les pays sont correctement classés.
-- [ ] Les filtres métier (Montana et dates avant le 01/12/2014) sont toujours présents.
-- [ ] Les étapes appliquées ne présentent pas d'erreur.
-
-
 ## Point de reprise
 
 Cliquez sur **Fermer et appliquer** puis enregistrez sous `TPSales-M04.pbix`. La table de faits unique chargée se nomme Financials et contient les champs enrichis, la mise à jour asiatique filtrée selon les mêmes règles et des dates valides.
-
-## Traçabilité
-
-Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : étapes 36–69 et 85 pour le tronc commun ; étapes 41–42 et 70–84 adaptées en bonus. L'ordre des transformations est sécurisé.. Les étapes sont reformulées et sélectionnées pour le parcours débutant.
 
 ---
 

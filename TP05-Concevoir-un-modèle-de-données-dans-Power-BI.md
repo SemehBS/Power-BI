@@ -116,22 +116,11 @@
 3. Sélectionnez une date dans un segment de test et constatez son effet sur les ventes.
 4. Expliquez pourquoi Calendar a une ligne par date alors que Financials peut présenter plusieurs lignes pour une même date.
 
-## Validation des acquis
-
-- [ ] Calendar contient une ligne par date, sans trou ni doublon, et couvre toutes les dates de Financials.
-- [ ] La relation active est matérialisée par les symboles 1 et * et filtre Financials depuis Calendar.
-- [ ] Les mois sont triés chronologiquement.
-- [ ] Le filtre Calendar modifie les visuels portant sur Financials.
-
-
 ## Point de reprise
 
 Enregistrez sous `TPSales-M05.pbix`. Le modèle contient Financials et Calendar, reliées par une relation active de type un-à-plusieurs. Supprimez les visuels de test ou conservez-les sur une page distincte nommée Tests.
 
-## Traçabilité
-
-Ce TP s'appuie sur le document initial `Instructions TPN°1.md` : étapes 92–118, sélection des attributs de date ; simplification du calendrier et ajout de Début mois.. Les étapes sont reformulées et sélectionnées pour le parcours débutant.
 
 ---
 
-[← TP 04](../04-Data-Transformation/TP04-Transformation.md) | [TP 06 →](../06-DAX-Fundamentals/TP06-DAX.md)
+[← TP 04](../TP04-Transformation.md) | [TP 06 →](../TP06-DAX.md)
